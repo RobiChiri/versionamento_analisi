@@ -2281,9 +2281,6 @@ valori possibili:
    Se >0 E (RC014001=0 e RC014005 = 0 e RC014006 = 0 e RC014007 = 0) allora errore QuadroRCMessaggi.PresenteSoloSe  "RC014003" "almeno uno dei seguenti campi RC014001, RC014005, RC014006, RC014007"
    Da rivedere: dal 2026 RC014005-RC014007 sono Tipologia, Redditi di lavoro dipendente e Redditi lavoro sportivo dilettantistico (non più dati del bonus)
    - Messaggio: [`QuadroRCMessaggi.PresenteSoloSe`](#msg-PresenteSoloSe) → "{0}: Può essere presente solo se compilato {1}"
-2. **RC014003-C02** · Errore
-   Se (RC014003+RC014004=0) E (Riporto da Prospetto CU=TRUE) E (esiste almeno una Cu in Prospetto CU con CU462A=TRUE) allora errore QuadroRCMessaggi.ImportiCampo463CompilareManualmente
-   - Messaggio: [`QuadroRCMessaggi.ImportiCampo463CompilareManualmente`](#msg-ImportiCampo463CompilareManualmente) → "Presenza in Prospetto CU di importi nel campo 463 rilevanti per la compilazione di RC14 col. 3 o col. 4: verificare e compilare manualmente questi campi"
 3. **RC014003-C03** · Warning
    Se (RC014003+RC014004>0) E (Riporto da Prospetto CU=TRUE) E (esiste almeno una Cu in Prospetto CU con CU462A=TRUE) allora warning QuadroRCMessaggi.ImportiCampo463VerificareCodice462
    - Messaggio: [`QuadroRCMessaggi.ImportiCampo463VerificareCodice462`](#msg-ImportiCampo463VerificareCodice462) → "Presenza in Prospetto CU di importi nel campo 463: verificare il codice nel campo 462 delle CU per il riporto MANUALE nei campi RC14 col. 3 o col.4"
