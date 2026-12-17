@@ -279,7 +279,7 @@ Replicare per RC2 e RC3
 - **Tipologia campo**: campo ministeriale
 - **Campo Applicativo**: `IndetDet`
 - **Formato**: N1
-- **Valori ammessi**: Vale 1 o 2
+- **Valori ammessi**: Vale 1, 2 o 3
 - **Mono modulo**: —
 - **Origine dati**: Prospetto CU
 - **Modificabile**:
