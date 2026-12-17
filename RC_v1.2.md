@@ -302,7 +302,8 @@ Replicare per RC2 e RC3
 Valori ammessi:
 - vuoto
 - 1 Contratto di lavoro a tempo Indeterminato
-- 2 Contratto lavoro a tempo Determinato
+- 2 Contratto a termine
+- 3 Contratto a chiamata
 
 Replicare per RC2 e RC3
 
@@ -2240,9 +2241,6 @@ valori possibili:
 1. **RC014002-C01** · Warning
    Se > 1200, allora warning MessaggiGenericiPF.NonPuoEssereMaggioreDiP  "1200,00"
    - Messaggio: [`MessaggiGenericiPF.NonPuoEssereMaggioreDiP`](#msg-NonPuoEssereMaggioreDiP) → "Non può essere maggiore di {0}"
-2. **RC014002-C02** · Errore
-   Se =0 e RC014001=1 allora errore QuadroRCMessaggi.ObbligatorioConCod1
-   - Messaggio: [`QuadroRCMessaggi.ObbligatorioConCod1`](#msg-ObbligatorioConCod1) → "Obbligatorio con codice "1" in colonna 1"
 3. **RC014002-C03** · Errore
    Se >0 e RC014001=2 allora errore QuadroRCMessaggi.AssenteConCod2
    - Messaggio: [`QuadroRCMessaggi.AssenteConCod2`](#msg-AssenteConCod2) → "Deve essere assente con codice "2" in colonna 1"
@@ -2251,6 +2249,17 @@ valori possibili:
 
 **Note**
 - —
+
+### RC014003A · Esenzione ricercatori e docenti
+
+- **Tipologia campo**: campo ministeriale
+- **Campo Applicativo**: `RiduzionePressioneFiscaleEsenzioneRicercatoriDocenti`
+- **Formato**: NP
+- **Valori ammessi**: —
+- **Mono modulo**: SI
+- **Origine dati**: manuale
+- **Modificabile**: SI
+- **Regole Frontend**: —
 
 <a id="RC014003"></a>
 ### RC014003 · Esenzione ricercatori e docenti
